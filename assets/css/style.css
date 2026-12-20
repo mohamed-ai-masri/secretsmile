@@ -1,0 +1,55 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f1ed;
+    margin: 0;
+    padding: 0;
+    color: #2f4f4f;
+}
+
+.container {
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.intro h1 {
+    color: #3a6e61;
+}
+
+.scroll-section {
+    margin: 30px 0;
+}
+
+.card {
+    background: #d6e3df;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.music a {
+    color: #1d4e3f;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+.heart {
+    font-size: 40px;
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
+
